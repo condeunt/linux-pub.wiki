@@ -5,14 +5,16 @@ Request VPN/Jump Host Access
 **Prerequisites:**
 * Must have an itocservices.com domain account. If you do not please have your manager provision your domain account in AIM.
 * Approved Safe Form Must be on file. This is to ensure PCI DSS Compliance with Privilege access tracking.
-* Request should be submitted by the manager for their entire team or for new team members one bulk request for all users is preferred.
+* Request should be submitted by the manager for their entire team or for new team members one bulk request for all users is preferred.  
+
 **Main Process:**
 * Manager should fill in the template attached EXACTLY (Do not add extra fields, do not change the formatting.
 * Phone numbers are to be EXACTLY like the example. Username = itocservices.com domain account
 * @itocservices.com (You must select either Phone Call or Text Message cannot have 2 entries for the same user).
 * Please remove the sample names when saving. Must be saved as a Comma Separated Value filetype. Managers
 * please only create one ticket and one MFA form with all of your direct reports in one file.
-* MFA Request .csv
+
+**MFA Request .csv**
 * Call 1-833-ASK-4HLP and get a Service Request (SR) opened to the DL-ITOC-ADServices DL-ITOC-
 * ADServices@conduent.com Team(tell them you don’t have access to open a SR.
 * Complete attached MFA Request.csv (only if requesting access to PCI)
